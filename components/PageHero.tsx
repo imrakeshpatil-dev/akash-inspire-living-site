@@ -9,7 +9,7 @@ interface PageHeroProps {
 
 export default function PageHero({ eyebrow, title, description, image }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-charcoal py-24 md:py-28">
+    <section className="premium-hero-stage relative overflow-hidden bg-charcoal py-24 md:py-28">
       <div className="absolute inset-0">
         <Image src={image} alt={title} fill sizes="100vw" className="hero-zoom object-cover" />
       </div>

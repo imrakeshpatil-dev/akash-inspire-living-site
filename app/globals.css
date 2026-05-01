@@ -14,10 +14,82 @@
   --dark: #1a1a1a;
   --radius: 16px;
   --shadow-soft: 0 8px 24px rgba(20, 20, 20, 0.06);
+  --shadow-depth: 0 20px 48px rgba(20, 20, 20, 0.14), 0 6px 16px rgba(20, 20, 20, 0.08);
+  --shadow-depth-hover: 0 28px 62px rgba(15, 15, 15, 0.2), 0 10px 24px rgba(15, 15, 15, 0.12);
+  --glow-gold-soft: 0 0 0 1px rgba(201, 169, 110, 0.35), 0 14px 32px rgba(201, 169, 110, 0.28);
+  --glow-gold-strong: 0 0 0 1px rgba(201, 169, 110, 0.55), 0 18px 38px rgba(201, 169, 110, 0.36);
 }
 
 .hero-zoom {
   animation: heroZoom 14s ease-out forwards;
+}
+
+.premium-hero-stage::before,
+.premium-hero-stage::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(12px);
+}
+
+.premium-hero-stage::before {
+  width: 500px;
+  height: 500px;
+  right: -140px;
+  top: -180px;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.24) 0%, rgba(201, 169, 110, 0) 70%);
+}
+
+.premium-hero-stage::after {
+  width: 420px;
+  height: 420px;
+  left: -120px;
+  bottom: -220px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0) 75%);
+}
+
+.premium-surface {
+  background: linear-gradient(165deg, #ffffff 0%, #fcfaf6 45%, #f8f4eb 100%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-depth), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transform: translateZ(0);
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+}
+
+.premium-surface:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201, 169, 110, 0.5);
+  box-shadow: var(--shadow-depth-hover), inset 0 1px 0 rgba(255, 255, 255, 0.98);
+}
+
+.premium-surface-dark {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+}
+
+.premium-surface-dark:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201, 169, 110, 0.5);
+  box-shadow: 0 30px 68px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(201, 169, 110, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.premium-gold-glow {
+  box-shadow: var(--glow-gold-soft);
+  transition: box-shadow 220ms ease, transform 220ms ease, border-color 220ms ease;
+}
+
+.premium-gold-glow:hover {
+  box-shadow: var(--glow-gold-strong);
+}
+
+.premium-trust {
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.17), rgba(255, 255, 255, 0.03));
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(7px);
 }
 
 @keyframes heroZoom {

@@ -9,8 +9,8 @@ interface ServiceCardProps {
 
 export default function ServiceCard({ title, description, href, icon }: ServiceCardProps) {
   return (
-    <article className="group rounded-2xl border border-black/10 bg-white p-7 shadow-luxe transition duration-200 hover:-translate-y-1 hover:border-gold/60">
-      <span className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-beige text-charcoal">
+    <article className="premium-surface group rounded-2xl bg-white p-7 shadow-luxe">
+      <span className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl border border-gold/35 bg-beige/80 text-charcoal premium-gold-glow">
         {icon}
       </span>
       <h3 className="mb-3 text-xl font-semibold tracking-tight text-charcoal">{title}</h3>

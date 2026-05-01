@@ -54,7 +54,7 @@ export default function LeadForm({ type, service, title }: Props) {
 
   return (
     <form
-      className="rounded-2xl border border-black/10 bg-white p-6 shadow-luxe"
+      className="premium-surface rounded-2xl border border-black/10 bg-white p-6 shadow-luxe"
       onSubmit={onSubmit}
     >
       <h3 className="mb-5 text-2xl font-semibold tracking-tight text-charcoal">
@@ -137,7 +137,7 @@ export default function LeadForm({ type, service, title }: Props) {
 
       <button
         type="submit"
-        className="mt-5 inline-flex rounded-xl bg-charcoal px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-white transition duration-200 hover:shadow-[0_0_0_4px_rgba(198,169,107,0.18)]"
+        className="premium-gold-glow mt-5 inline-flex rounded-xl bg-charcoal px-5 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-white transition duration-200 hover:shadow-[0_0_0_4px_rgba(198,169,107,0.18)]"
         disabled={status === "loading"}
       >
         {status === "loading" ? "Submitting..." : type === "quote" ? "Get Quote" : "Book Visit"}

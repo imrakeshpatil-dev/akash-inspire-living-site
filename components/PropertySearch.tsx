@@ -32,7 +32,7 @@ export default function PropertySearch({ properties }: Props) {
           <h2 className="text-3xl font-bold tracking-tight text-charcoal md:text-4xl">Find High-Potential Properties</h2>
         </div>
 
-        <div className="mb-5 grid gap-3 rounded-2xl border border-black/10 bg-white p-4 shadow-luxe md:grid-cols-[1.6fr_1fr_1.4fr] md:items-end">
+        <div className="premium-surface mb-5 grid gap-3 rounded-2xl border border-black/10 bg-white p-4 shadow-luxe md:grid-cols-[1.6fr_1fr_1.4fr] md:items-end">
           <input
             placeholder="Search locality (e.g. Shah Bazar)"
             value={location}
@@ -69,7 +69,7 @@ export default function PropertySearch({ properties }: Props) {
           {filtered.map((property) => (
             <article
               key={property.title}
-              className="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-luxe transition duration-200 hover:-translate-y-1"
+              className="premium-surface overflow-hidden rounded-2xl border border-black/10 bg-white shadow-luxe"
             >
               <Image
                 src={property.coverImage}

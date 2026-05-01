@@ -84,7 +84,7 @@ export default async function HomePage() {
     <>
       <SchemaScript data={organizationSchema} />
 
-      <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-charcoal">
+      <section className="premium-hero-stage relative flex min-h-[92vh] items-end overflow-hidden bg-charcoal">
         <div className="absolute inset-0">
           <Image
             src={brandMedia.hero}
@@ -109,13 +109,13 @@ export default async function HomePage() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href="/contact"
-              className="inline-flex rounded-xl bg-gold px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-charcoal transition duration-200 hover:shadow-[0_0_0_4px_rgba(198,169,107,0.18)]"
+              className="premium-gold-glow inline-flex rounded-xl bg-gold px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-charcoal transition duration-200 hover:shadow-[0_0_0_4px_rgba(198,169,107,0.18)]"
             >
               Book a Site Visit
             </Link>
             <a
               href={`tel:${process.env.NEXT_PUBLIC_PHONE || brandContact.phone}`}
-              className="inline-flex rounded-xl border border-white/70 px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-white transition duration-200 hover:border-white"
+              className="inline-flex rounded-xl border border-white/70 bg-white/[0.05] px-6 py-3 text-sm font-semibold uppercase tracking-[0.14em] text-white transition duration-200 hover:border-white hover:shadow-[0_0_0_1px_rgba(255,255,255,0.32),0_14px_34px_rgba(0,0,0,0.28)]"
             >
               Call Now
             </a>
@@ -123,7 +123,7 @@ export default async function HomePage() {
 
           <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {trustStats.map((item) => (
-              <div key={item.label} className="rounded-xl border border-white/30 bg-white/5 px-4 py-3 backdrop-blur-sm">
+              <div key={item.label} className="premium-trust rounded-xl px-4 py-3">
                 <p className="text-lg font-semibold text-white">{item.value}</p>
                 <p className="text-xs uppercase tracking-[0.13em] text-white/80">{item.label}</p>
               </div>
@@ -211,7 +211,7 @@ export default async function HomePage() {
             <LeadForm type="quote" title="Tell Us What You Want to Build" />
           </Reveal>
           <Reveal>
-            <article className="rounded-2xl border border-black/10 bg-white p-7 shadow-luxe">
+            <article className="premium-surface rounded-2xl border border-black/10 bg-white p-7 shadow-luxe">
               <h3 className="mb-4 text-2xl font-semibold tracking-tight text-charcoal">Why Premium Clients Work With Us</h3>
               <ul className="space-y-3 text-sm leading-relaxed text-charcoal/75">
                 <li>Single-window strategy for construction, interiors, and investment decisions</li>
